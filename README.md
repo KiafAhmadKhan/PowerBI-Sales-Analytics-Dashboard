@@ -14,7 +14,7 @@
 
 <div align="center">
   <h2>🖼️ Dashboard Preview</h2>
-  <img src="<img width="1253" height="697" alt="image" src="https://github.com/user-attachments/assets/65dcfe1e-6514-4c3b-9338-1e219f4acec7" />" alt="Power BI Sales Report Dashboard" width="100%" />
+  <img src="https://github.com/user-attachments/assets/65dcfe1e-6514-4c3b-9338-1e219f4acec7" alt="Power BI Sales Report Dashboard" width="100%" />
 </div>
 
 
