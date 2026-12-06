@@ -1,0 +1,81 @@
+OrderID,OrderDate,CustomerName,City,Region,Category,SubCategory,Product,Quantity,UnitPrice,DiscountPct,Sales,Cost,Profit,PaymentMode,Salesperson
+ORD1077,2026-01-09,Ananya Das,Pune,West,Furniture,Chairs,Office Chair,1,7500,0.1,6750.0,4800,1950.0,Net Banking,Aarav
+ORD1069,2026-01-09,Kabir Singh,Hyderabad,South,Electronics,Accessories,Headphones,5,2500,0.15,10625.0,7000,3625.0,UPI,Aarav
+ORD1026,2026-01-12,Kabir Singh,Chennai,South,Furniture,Tables,Desk,2,12000,0.15,20400.0,16400,4000.0,Cash,Priya
+ORD1080,2026-01-13,Meera Patel,Chennai,South,Furniture,Chairs,Office Chair,4,7500,0.1,27000.0,19200,7800.0,UPI,Neha
+ORD1042,2026-01-15,Rohan Verma,Hyderabad,South,Electronics,Mobiles,Smartphone,4,22000,0.15,74800.0,66000,8800.0,Net Banking,Rahul
+ORD1062,2026-01-24,Dev Malhotra,Kolkata,East,Furniture,Tables,Desk,2,12000,0.05,22800.0,16400,6400.0,Card,Priya
+ORD1004,2026-01-26,Kabir Singh,Kolkata,East,Electronics,Computers,Laptop,5,55000,0.1,247500.0,210000,37500.0,UPI,Ishita
+ORD1003,2026-01-31,Rohan Verma,Jaipur,North,Furniture,Chairs,Office Chair,5,7500,0.1,33750.0,24000,9750.0,Card,Ishita
+ORD1021,2026-02-04,Kabir Singh,Bengaluru,South,Electronics,Computers,Monitor,1,14000,0.0,14000.0,9800,4200.0,Net Banking,Priya
+ORD1023,2026-02-06,Kabir Singh,Ahmedabad,West,Electronics,Mobiles,Smartphone,5,22000,0.0,110000.0,82500,27500.0,Net Banking,Priya
+ORD1001,2026-02-07,Rohan Verma,Lucknow,North,Stationery,Paper,Notebook,4,80,0.0,320.0,140,180.0,Cash,Ishita
+ORD1017,2026-02-12,Meera Patel,Bengaluru,South,Stationery,Paper,Notebook,2,80,0.0,160.0,70,90.0,Card,Priya
+ORD1025,2026-02-13,Meera Patel,Chennai,South,Electronics,Computers,Monitor,4,14000,0.05,53200.0,39200,14000.0,UPI,Rahul
+ORD1002,2026-02-14,Sara Khan,Hyderabad,South,Electronics,Computers,Laptop,2,55000,0.0,110000.0,84000,26000.0,Net Banking,Aarav
+ORD1012,2026-02-17,Ananya Das,Kolkata,East,Electronics,Computers,Monitor,4,14000,0.0,56000.0,39200,16800.0,Net Banking,Aarav
+ORD1022,2026-02-22,Aditi Sharma,Ahmedabad,West,Electronics,Mobiles,Smartphone,5,22000,0.0,110000.0,82500,27500.0,Card,Ishita
+ORD1014,2026-03-01,Dev Malhotra,Ahmedabad,West,Electronics,Computers,Monitor,2,14000,0.15,23800.0,19600,4200.0,UPI,Priya
+ORD1040,2026-03-03,Aditi Sharma,Lucknow,North,Electronics,Accessories,Headphones,4,2500,0.15,8500.0,5600,2900.0,Cash,Ishita
+ORD1055,2026-03-08,Aditi Sharma,Hyderabad,South,Stationery,Paper,Notebook,4,80,0.05,304.0,140,164.0,Card,Aarav
+ORD1051,2026-03-08,Sara Khan,Delhi,North,Furniture,Tables,Desk,2,12000,0.05,22800.0,16400,6400.0,Cash,Neha
+ORD1016,2026-03-12,Sara Khan,Bengaluru,South,Electronics,Computers,Monitor,5,14000,0.05,66500.0,49000,17500.0,Cash,Neha
+ORD1044,2026-03-12,Sara Khan,Hyderabad,South,Furniture,Tables,Desk,2,12000,0.1,21600.0,16400,5200.0,UPI,Neha
+ORD1068,2026-03-16,Aditi Sharma,Lucknow,North,Electronics,Computers,Monitor,3,14000,0.15,35700.0,29400,6300.0,Net Banking,Ishita
+ORD1061,2026-03-25,Aditi Sharma,Jaipur,North,Electronics,Computers,Laptop,3,55000,0.1,148500.0,126000,22500.0,UPI,Neha
+ORD1010,2026-03-26,Vikram Rao,Jaipur,North,Electronics,Mobiles,Smartphone,5,22000,0.1,99000.0,82500,16500.0,Card,Neha
+ORD1034,2026-03-29,Meera Patel,Bengaluru,South,Electronics,Computers,Monitor,1,14000,0.0,14000.0,9800,4200.0,UPI,Priya
+ORD1057,2026-04-02,Ananya Das,Pune,West,Furniture,Chairs,Office Chair,4,7500,0.15,25500.0,19200,6300.0,Cash,Aarav
+ORD1018,2026-04-04,Ananya Das,Delhi,North,Furniture,Chairs,Office Chair,4,7500,0.15,25500.0,19200,6300.0,Cash,Aarav
+ORD1064,2026-04-04,Aditi Sharma,Pune,West,Electronics,Computers,Laptop,2,55000,0.05,104500.0,84000,20500.0,Cash,Neha
+ORD1006,2026-04-07,Vikram Rao,Jaipur,North,Electronics,Accessories,Headphones,5,2500,0.15,10625.0,7000,3625.0,UPI,Ishita
+ORD1065,2026-04-13,Kabir Singh,Chennai,South,Electronics,Mobiles,Smartphone,3,22000,0.15,56100.0,49500,6600.0,UPI,Aarav
+ORD1056,2026-04-14,Ananya Das,Pune,West,Electronics,Accessories,Headphones,1,2500,0.0,2500.0,1400,1100.0,Cash,Ishita
+ORD1007,2026-04-16,Dev Malhotra,Kolkata,East,Electronics,Mobiles,Smartphone,1,22000,0.15,18700.0,16500,2200.0,Net Banking,Rahul
+ORD1078,2026-04-18,Rohan Verma,Pune,West,Electronics,Computers,Monitor,4,14000,0.0,56000.0,39200,16800.0,UPI,Priya
+ORD1047,2026-04-25,Meera Patel,Bengaluru,South,Electronics,Mobiles,Smartphone,4,22000,0.0,88000.0,66000,22000.0,Net Banking,Ishita
+ORD1050,2026-04-28,Rohan Verma,Hyderabad,South,Furniture,Tables,Desk,1,12000,0.0,12000.0,8200,3800.0,UPI,Rahul
+ORD1041,2026-05-08,Kabir Singh,Jaipur,North,Electronics,Computers,Monitor,5,14000,0.0,70000.0,49000,21000.0,Cash,Aarav
+ORD1046,2026-05-10,Meera Patel,Lucknow,North,Electronics,Mobiles,Smartphone,3,22000,0.0,66000.0,49500,16500.0,Net Banking,Priya
+ORD1027,2026-05-14,Vikram Rao,Hyderabad,South,Electronics,Computers,Laptop,3,55000,0.0,165000.0,126000,39000.0,Card,Rahul
+ORD1054,2026-05-16,Rohan Verma,Kolkata,East,Electronics,Mobiles,Smartphone,2,22000,0.0,44000.0,33000,11000.0,Net Banking,Aarav
+ORD1072,2026-05-16,Kabir Singh,Chennai,South,Electronics,Mobiles,Smartphone,3,22000,0.0,66000.0,49500,16500.0,Card,Priya
+ORD1053,2026-05-18,Aditi Sharma,Lucknow,North,Electronics,Computers,Laptop,4,55000,0.0,220000.0,168000,52000.0,UPI,Rahul
+ORD1013,2026-05-26,Sara Khan,Pune,West,Electronics,Computers,Laptop,5,55000,0.1,247500.0,210000,37500.0,Cash,Aarav
+ORD1037,2026-05-30,Kabir Singh,Delhi,North,Furniture,Chairs,Office Chair,3,7500,0.0,22500.0,14400,8100.0,Cash,Rahul
+ORD1008,2026-06-03,Kabir Singh,Kolkata,East,Electronics,Computers,Monitor,4,14000,0.05,53200.0,39200,14000.0,Card,Priya
+ORD1028,2026-06-18,Kabir Singh,Hyderabad,South,Furniture,Chairs,Office Chair,5,7500,0.15,31875.0,24000,7875.0,Card,Priya
+ORD1074,2026-06-19,Ananya Das,Jaipur,North,Furniture,Chairs,Office Chair,5,7500,0.0,37500.0,24000,13500.0,Cash,Ishita
+ORD1030,2026-06-26,Dev Malhotra,Chennai,South,Furniture,Tables,Desk,3,12000,0.0,36000.0,24600,11400.0,Cash,Rahul
+ORD1048,2026-07-02,Vikram Rao,Ahmedabad,West,Stationery,Writing,Pen Pack,4,120,0.0,480.0,220,260.0,UPI,Rahul
+ORD1063,2026-07-06,Vikram Rao,Chennai,South,Furniture,Tables,Desk,1,12000,0.05,11400.0,8200,3200.0,Cash,Priya
+ORD1070,2026-07-12,Dev Malhotra,Lucknow,North,Electronics,Computers,Laptop,3,55000,0.0,165000.0,126000,39000.0,UPI,Aarav
+ORD1015,2026-07-20,Dev Malhotra,Lucknow,North,Furniture,Tables,Desk,2,12000,0.1,21600.0,16400,5200.0,UPI,Priya
+ORD1020,2026-07-23,Sara Khan,Chennai,South,Electronics,Computers,Laptop,5,55000,0.1,247500.0,210000,37500.0,Net Banking,Aarav
+ORD1060,2026-07-27,Vikram Rao,Ahmedabad,West,Furniture,Chairs,Office Chair,2,7500,0.0,15000.0,9600,5400.0,UPI,Priya
+ORD1045,2026-08-08,Rohan Verma,Ahmedabad,West,Electronics,Computers,Monitor,1,14000,0.0,14000.0,9800,4200.0,Card,Rahul
+ORD1033,2026-08-11,Vikram Rao,Mumbai,West,Stationery,Writing,Pen Pack,4,120,0.0,480.0,220,260.0,UPI,Neha
+ORD1049,2026-08-14,Aditi Sharma,Ahmedabad,West,Electronics,Computers,Laptop,5,55000,0.1,247500.0,210000,37500.0,Net Banking,Rahul
+ORD1039,2026-08-14,Meera Patel,Hyderabad,South,Electronics,Accessories,Headphones,5,2500,0.0,12500.0,7000,5500.0,UPI,Priya
+ORD1071,2026-08-22,Rohan Verma,Chennai,South,Furniture,Chairs,Office Chair,3,7500,0.0,22500.0,14400,8100.0,UPI,Ishita
+ORD1038,2026-08-23,Sara Khan,Lucknow,North,Stationery,Writing,Pen Pack,1,120,0.05,114.0,55,59.0,Card,Ishita
+ORD1076,2026-08-26,Dev Malhotra,Pune,West,Electronics,Computers,Monitor,5,14000,0.05,66500.0,49000,17500.0,Net Banking,Aarav
+ORD1031,2026-08-29,Kabir Singh,Mumbai,West,Electronics,Mobiles,Smartphone,1,22000,0.0,22000.0,16500,5500.0,Cash,Priya
+ORD1024,2026-08-31,Rohan Verma,Ahmedabad,West,Furniture,Tables,Desk,5,12000,0.05,57000.0,41000,16000.0,UPI,Neha
+ORD1035,2026-08-31,Vikram Rao,Lucknow,North,Electronics,Computers,Monitor,5,14000,0.15,59500.0,49000,10500.0,Card,Ishita
+ORD1032,2026-09-03,Vikram Rao,Kolkata,East,Electronics,Computers,Monitor,5,14000,0.0,70000.0,49000,21000.0,UPI,Aarav
+ORD1073,2026-09-03,Ananya Das,Chennai,South,Electronics,Computers,Monitor,4,14000,0.0,56000.0,39200,16800.0,UPI,Ishita
+ORD1075,2026-09-06,Ananya Das,Delhi,North,Electronics,Accessories,Headphones,4,2500,0.0,10000.0,5600,4400.0,UPI,Priya
+ORD1029,2026-09-10,Vikram Rao,Mumbai,West,Stationery,Writing,Pen Pack,2,120,0.15,204.0,110,94.0,UPI,Aarav
+ORD1052,2026-09-11,Vikram Rao,Hyderabad,South,Electronics,Accessories,Headphones,5,2500,0.15,10625.0,7000,3625.0,UPI,Rahul
+ORD1009,2026-09-11,Vikram Rao,Kolkata,East,Electronics,Mobiles,Smartphone,3,22000,0.15,56100.0,49500,6600.0,Net Banking,Rahul
+ORD1058,2026-09-16,Kabir Singh,Delhi,North,Furniture,Tables,Desk,1,12000,0.0,12000.0,8200,3800.0,Net Banking,Priya
+ORD1079,2026-09-18,Ananya Das,Ahmedabad,West,Furniture,Tables,Desk,2,12000,0.15,20400.0,16400,4000.0,UPI,Rahul
+ORD1036,2026-09-27,Meera Patel,Delhi,North,Electronics,Accessories,Headphones,1,2500,0.0,2500.0,1400,1100.0,Net Banking,Priya
+ORD1043,2026-10-01,Dev Malhotra,Pune,West,Furniture,Chairs,Office Chair,4,7500,0.15,25500.0,19200,6300.0,Card,Ishita
+ORD1005,2026-10-04,Rohan Verma,Pune,West,Electronics,Accessories,Headphones,4,2500,0.0,10000.0,5600,4400.0,Cash,Ishita
+ORD1059,2026-10-07,Sara Khan,Jaipur,North,Electronics,Computers,Monitor,4,14000,0.1,50400.0,39200,11200.0,Cash,Priya
+ORD1019,2026-10-17,Vikram Rao,Bengaluru,South,Electronics,Accessories,Headphones,5,2500,0.05,11875.0,7000,4875.0,Card,Ishita
+ORD1011,2026-10-21,Vikram Rao,Delhi,North,Stationery,Writing,Pen Pack,1,120,0.15,102.0,55,47.0,Cash,Rahul
+ORD1067,2026-10-27,Meera Patel,Pune,West,Furniture,Tables,Desk,2,12000,0.0,24000.0,16400,7600.0,Net Banking,Rahul
+ORD1066,2026-10-28,Aditi Sharma,Jaipur,North,Furniture,Tables,Desk,2,12000,0.1,21600.0,16400,5200.0,Net Banking,Aarav
